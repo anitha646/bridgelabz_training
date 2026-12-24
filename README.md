@@ -2,7 +2,7 @@
 
 A structured codebase showcasing Java solutions, algorithmic exercises, and core software practices from my BridgeLabz bootcamp.
 
-> **Note:** Daily work is committed to the `feature/practice-problems` branch before review and merging into `main`.
+
 
 ## Branch Structure
 
