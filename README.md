@@ -1,37 +1,40 @@
-# bridgelabz_training
+# BridgeLabz Java Training
 
+A structured codebase showcasing Java solutions, algorithmic exercises, and core software practices from my BridgeLabz bootcamp.
 
-A structured repository documenting Java programming exercises, logical problem-solving assignments, and foundational software engineering practices completed during the BridgeLabz training program.
-Note: Active development and daily practice solutions are maintained in the feature/practice-problems branch prior to review and integration into main.
+> **Note:** Daily work is committed to the `feature/practice-problems` branch before review and merging into `main`.
 
-Branching Workflow
+## Branch Structure
 
-• main — Production-ready branch housing reviewed and finalized modules.
-• dev — Integration branch used for consolidating and validating completed problem sets.
-• feature/practice-problems — Active development branch containing current Java implementations (logical_problem.java) and execution outputs.
+- **`main`** — Finalized modules and stable documentation.
+- **`dev`** — Staging area for testing and combining exercises.
+- **`feature/practice-problems`** — Active workspace holding current `.java` solutions and console screenshots.
 
-Training Modules
+## Completed & Upcoming Topics
 
-• [x] Version Control & Repository Setup — Established repository structure and multi-branch Git workflow.
-• [x] Programming Fundamentals — Core syntax, data types, arithmetic operations, unit conversions, and standard I/O handling via Scanner.
-• [ ] Control Flow & Logical Constructs — Conditional branching (if-else, switch), iterative loops (for, while), and mathematical logic implementations.
+- [x] **Git Setup** — Configured multi-branch repository layout.
+- [x] **Java Basics** — Data types, operators, unit conversions, and `Scanner` I/O.
+- [ ] **Control Flow** — Conditionals (`if-else`, `switch`) and loops (`for`, `while`).
 
-Technical Environment
+## Tools Used
 
-• Language: Java
-• Development Environment: Notepad++
-• Version Control: Git & GitHub
+- **Language:** Java
+- **Editor:** Notepad++
+- **Source Control:** Git & GitHub
 
-Local Execution
+## Running the Code
 
-1. Clone the repository:bash
-git clone https://github.com/anitha646/bridgelabz_training.git
-cd bridgelabz_training
-Use code with caution.
-2. Checkout the active development branch:bash
-git checkout feature/practice-problems
-Use code with caution.
-3. Compile and execute the source file:bash
-javac logical_problem.java
-java logical_problem
-Use code with caution.
+1. Download the repository:
+   ```bash
+   git clone https://github.com/anitha646/bridgelabz_training.git
+   cd bridgelabz_training
+   ```
+2. Switch to the working branch:
+   ```bash
+   git checkout feature/practice-problems
+   ```
+3. Compile and run a solution:
+   ```bash
+   javac logical_problem.java
+   java logical_problem
+   ```
