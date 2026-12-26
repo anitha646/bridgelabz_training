@@ -1,0 +1,25 @@
+import java.util.Scanner;
+
+public class SumNaturalNumbersFor {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter a natural number: ");
+        int number = sc.nextInt();
+
+        if (number >= 1) {
+            int formulaSum = number * (number + 1) / 2;
+
+            int loopSum = 0;
+            for (int i = 1; i <= number; i++) {
+                loopSum += i;
+            }
+
+            System.out.println("Formula result: " + formulaSum);
+            System.out.println("For loop result: " + loopSum);
+            System.out.println("Both computations are equal: " + (formulaSum == loopSum));
+        } else {
+            System.out.println("The number " + number + " is not a natural number");
+        }
+        sc.close();
+    }
+}
