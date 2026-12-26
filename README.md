@@ -12,9 +12,10 @@ A structured codebase showcasing Java solutions, algorithmic exercises, and core
 
 ## Completed & Upcoming Topics
 
-- [x] **Git Setup** — Configured multi-branch repository layout.
-- [x] **Java Basics** — Data types, operators, unit conversions, and `Scanner` I/O.
+- [ ] **Git Setup** — Configured multi-branch repository layout.
+- [ ] **Java Basics** — Data types, operators, unit conversions, and `Scanner` I/O.
 - [ ] **Control Flow** — Conditionals (`if-else`, `switch`) and loops (`for`, `while`).
+- [ ] **Arrays** — Single dimentional and multidimentional array
 
 ## Tools Used
 
