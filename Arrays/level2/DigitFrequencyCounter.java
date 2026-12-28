@@ -13,23 +13,12 @@ public class DigitFrequencyCounter {
             return;
         }
 
-        long temp = number;
-        int count = 0;
-        while (temp != 0) {
-            count++;
-            temp /= 10;
-        }
-
-        int[] digits = new int[count];
-        temp = number;
-        for (int i = 0; i < count; i++) {
-            digits[i] = (int) (temp % 10);
-            temp /= 10;
-        }
-
         int[] frequency = new int[10];
-        for (int i = 0; i < count; i++) {
-            frequency[digits[i]]++;
+        long temp = number;
+        while (temp > 0) {
+            int digit = (int) (temp % 10);
+            frequency[digit]++;
+            temp /= 10;
         }
 
         System.out.println("Digit frequencies in " + number + ":");
